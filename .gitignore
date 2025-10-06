@@ -1,0 +1,12 @@
+# Ignore environment file with API keys
+.env
+
+# Ignore output files
+outputs/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/

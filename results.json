@@ -1,0 +1,29 @@
+{
+  "prompt": "Generate ideas",
+  "parameters": {
+    "temperature": 1.0,
+    "max_tokens": 100,
+    "top_p": 0.9,
+    "top_k": 50,
+    "frequency_penalty": 0.5,
+    "presence_penalty": 0.3,
+    "stop_sequences": null
+  },
+  "runs": 1,
+  "results": [
+    {
+      "prompt": "Generate ideas",
+      "response": "to make your own products\n\nWe can also create custom designs for you to customize them for your customers.\n\nWe can add the following rules to your existing customer contracts.\n\nThe first rule to be added is that a website may include the following rules to its own contract:\n\nThe site needs your consent to be used. If your site is not a registered website, you can also add your user account as part of the form below to opt out. If you're not sure",
+      "model": "Hugging Face GPT-2",
+      "parameters": {
+        "temperature": 1.0,
+        "max_tokens": 100,
+        "top_p": 0.9,
+        "top_k": 50,
+        "frequency_penalty": 0.5,
+        "presence_penalty": 0.3,
+        "stop_sequences": null
+      }
+    }
+  ]
+}

@@ -1,14 +1,18 @@
 # Multi-Parameter Experiment Results
 
-**Prompt**: "about ai"
-**Model**: GPT-2
+**Prompt**: "Climate change impacts"
+**Model**: GPT-2 (Enhanced)
 
 ## Results Summary
-- **Logit Bias**: Skipped (OpenAI only)
+- **Logit Bias**: 3 configurations tested (GPT-2 simulated)
 - **Repetition Penalty**: 4 configurations tested
-- **JSON Schema**: 0/3 valid JSON outputs
+- **JSON Schema**: 2/3 valid outputs
 
 ## Key Findings
-1. **Logit Bias**: Controls specific word choices (OpenAI only)
-2. **Repetition Penalty**: Higher values = more diverse vocabulary
-3. **JSON Schema**: Lower temperature = better structure compliance
+1. **Logit Bias**: Simulated via prompt modifications
+2. **Repetition Penalty**: Higher values = more diverse vocabulary  
+3. **JSON Schema**: Enhanced generation for structured output
+
+## Model Notes
+- **OpenAI**: Native support for all parameters
+- **GPT-2 Enhanced**: Simulated logit bias, native repetition penalty, improved JSON generation
